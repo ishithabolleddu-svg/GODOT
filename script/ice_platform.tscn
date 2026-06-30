@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://cgk16y0e5mp0s"]
+
+[ext_resource type="Texture2D" uid="uid://c3bck5bv0ma0i" path="res://assets/sprites/platforms.png" id="1_155ku"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_155ku"]
+size = Vector2(31, 8)
+
+[node name="ice_platform" type="AnimatableBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, 0)
+shape = SubResource("RectangleShape2D_155ku")
+
+[node name="Platforms" type="Sprite2D" parent="."]
+texture = ExtResource("1_155ku")
+region_enabled = true
+region_rect = Rect2(15.6772, 48.2129, 32.862, 9.14042)

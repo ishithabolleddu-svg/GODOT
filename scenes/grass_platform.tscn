@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://cl5urai814ii"]
+
+[ext_resource type="Texture2D" uid="uid://c3bck5bv0ma0i" path="res://assets/sprites/platforms.png" id="1_h4alt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5desb"]
+size = Vector2(103, 26)
+
+[node name="grass platform" type="AnimatableBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 1)
+scale = Vector2(0.445161, 0.445161)
+shape = SubResource("RectangleShape2D_5desb")
+
+[node name="Platforms" type="Sprite2D" parent="."]
+position = Vector2(2.48386, 1.89999)
+scale = Vector2(1.48387, 1.38)
+texture = ExtResource("1_h4alt")
+region_enabled = true
+region_rect = Rect2(15.8268, -0.148148, 33.988, 10.4691)

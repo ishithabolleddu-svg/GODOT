@@ -1,0 +1,14 @@
+AudioStreamPlayer2D
+AnimationPlayer
+Label
+Node
+TileMapLayer
+Node2D
+CharacterBody2D
+TileMap
+RayCast2D
+CollisionShape2D
+AnimatedSprite2D
+AnimatableBody2D
+Timer
+Area2D
